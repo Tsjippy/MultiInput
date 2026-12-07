@@ -10,6 +10,7 @@
 
 ### Updated
 - prevent duplcate initialization
+- bug
 
 ## [1.0.1] - 2026-09-25
 
@@ -22,6 +23,7 @@
 
 ### Updated
 - prevent duplcate initialization
+- bug
 
 ## [1.0.0] - 2026-09-25
 

@@ -306,5 +306,9 @@ export class MultiInput {
 }
 
 export const attachAll = () => {
-  document.querySelectorAll(`input[type="text"][multiple], input[type="email"][multiple], input[type="tel"][multiple], input[type="url"][multiple]`).forEach( el => new MultiInput(el));
+  document.querySelectorAll(`input[type="text"][multiple], input[type="email"][multiple], input[type="tel"][multiple], input[type="url"][multiple]`).forEach( el => {
+    if(el._multiInput === undefined){
+      new MultiInput(el)
+    }
+  });
 }

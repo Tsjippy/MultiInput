@@ -8,6 +8,10 @@ export class MultiInput {
       throw new Error('Invalid element provided to MultiInput - must be a valid DOM element');
     }
 
+    if(element._multiInput != undefined){
+      throw new Error('Element already initialized as a MultiInput');
+    }
+
     this.el               = element;
     this.el._multiInput   = this;
     this.defaultOptions   = {

@@ -9,6 +9,7 @@
 ### Fixed
 
 ### Updated
+- prevent duplcate initialization
 
 ## [1.0.1] - 2026-09-25
 
@@ -20,6 +21,7 @@
 ### Fixed
 
 ### Updated
+- prevent duplcate initialization
 
 ## [1.0.0] - 2026-09-25
 
